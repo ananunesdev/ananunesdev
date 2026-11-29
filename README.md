@@ -63,7 +63,7 @@ Utilizo este espaço para documentar pesquisas, desenvolver projetos práticos, 
 
 Repositório dedicado à pesquisa e documentação técnica em Segurança da Informação, reunindo estudos, laboratórios, experimentos e projetos práticos.
 
-[ACESSAR REPOSITÓRIO →](https://github.com/ananunesdev/security-research-hub)
+[ACESSAR REPOSITÓRIO](https://github.com/ananunesdev/security-research-hub)
 
 ## 04. APRENDIZADO CONTÍNUO
 
